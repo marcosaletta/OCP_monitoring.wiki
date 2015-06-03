@@ -19,8 +19,26 @@ and than
   
 In order to set the password for the database   
 ``/usr/bin/mysql_secure_installation``  
-
-    
+  
+edit timezone in `/etc/httpd/conf.d/zabbix` to read this, or your own time zone:  
+`php_value date.timezone Europe/London`    
+Restart the `httpd`:  
+``service httpd restart``    
+  
+Create the zabbix scheme:  
+``mysql -u root -p``
+In the MySQL console:
+```
+mysql> create database zabbix character set utf8;
+mysql> grant all privileges on zabbix.* to 'zabbix'@'localhost' identified by 'password';
+mysql> flush privileges;
+```  
+Back in the shell we load the Zabbix SQL in the database we just created:  
+```
+mysql -u zabbix -p $zabbix_pwd < /usr/share/doc/zabbix-server-mysql-2.2.9/create/schema.sql
+mysql -u zabbix -p $zabbix_pwd < /usr/share/doc/zabbix-server-mysql-2.2.9/create/images.sql
+mysql -u zabbix -p $zabbix_pwd < /usr/share/doc/zabbix-server-mysql-2.2.9/create/data.sql
+```    
 
 
 
