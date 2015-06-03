@@ -2,16 +2,15 @@
 
 ## Installation of Zabbix 2.2.x on CentOS 7    
     
-  
+Download the repository for zabbix  
 ``rpm -i http://repo.zabbix.com/zabbix/2.2/rhel/7/x86_64/zabbix-release-2.2-1.el7.noarch.rpm``  
-  
+and update the system   
 ``yum update``    
   
 To install `zabbix-server` and `zabbix-web-frontend`:  
 ``yum install -y zabbix-server-mysql.x86_64 zabbix-web-mysql.noarch``  
 
 **NOTE**Manca esplicitamente l'installazione del database  
-  
 To install `mysql` first install `epel` repository  
 ``yum install -y epel-release.noarch``  
 and than   
@@ -19,8 +18,9 @@ and than
   
 In order to set the password for the database   
 ``/usr/bin/mysql_secure_installation``  
-  
-edit timezone in `/etc/httpd/conf.d/zabbix` to read this, or your own time zone:  
+and replay yes to all other questions.
+      
+Edit timezone in `/etc/httpd/conf.d/zabbix` to read this, or your own time zone:  
 `php_value date.timezone Europe/London`    
 Restart the `httpd`:  
 ``service httpd restart``    
@@ -38,7 +38,8 @@ Back in the shell we load the Zabbix SQL in the database we just created:
 mysql -u zabbix -p $zabbix_pwd < /usr/share/doc/zabbix-server-mysql-2.2.9/create/schema.sql
 mysql -u zabbix -p $zabbix_pwd < /usr/share/doc/zabbix-server-mysql-2.2.9/create/images.sql
 mysql -u zabbix -p $zabbix_pwd < /usr/share/doc/zabbix-server-mysql-2.2.9/create/data.sql
-```    
+```  
+Now the web interface of zabbix should be     
 
 
 
