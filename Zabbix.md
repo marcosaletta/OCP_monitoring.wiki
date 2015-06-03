@@ -15,7 +15,11 @@ To install `zabbix-server` and `zabbix-web-frontend`:
 To install `mysql` first install `epel` repository  
 ``yum install -y epel-release.noarch``  
 and than   
-``yum install -y mysql-community-server.x86_64``  
+``yum install -y mysql-community-server.x86_64``    
+  
+In order to set the password for the database   
+``/usr/bin/mysql_secure_installation``  
+
     
 
 
