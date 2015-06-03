@@ -1,1 +1,1 @@
-Wiki per OCP monitoring
+Welcome on the OCP guide for the deployment of a monitoring solution based on Zabbix.
