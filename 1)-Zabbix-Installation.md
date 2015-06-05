@@ -31,9 +31,10 @@ To create the zabbix scheme sign in mysql:
 and in the MySQL console do:
 ```
 mysql> create database zabbix character set utf8;
-mysql> grant all privileges on zabbix.* to 'zabbix'@'localhost' identified by 'password';
+mysql> grant all privileges on zabbix.* to 'zabbix'@'localhost' identified by '$zabbix_pwd';
 mysql> flush privileges;
 ```  
+where `$zabbix_pwd` is the password you have chosen for the table.
 Back in the shell we load the Zabbix SQL in the database we just created:  
 ```
 mysql -u zabbix -p $zabbix_pwd < /usr/share/doc/zabbix-server-mysql-2.2.9/create/schema.sql
@@ -42,8 +43,32 @@ mysql -u zabbix -p $zabbix_pwd < /usr/share/doc/zabbix-server-mysql-2.2.9/create
 ```  
 It may take a while.  
   
-
-
+  
+### Front-end access  
+  
+**Nota** Nella guida sembra che l'accesso venga effettuato utilizzando l'utente root invece che zabbix  
+  
+Go to the URL: `http://<IP_seerver>:80/zabbix/`, that will  redirect you at URL `http://<IP_seerver>:80/zabbix/setup.php`.  
+Press the `Next` button and than check the pre-requirements.  
+Press next again and set the connections datas:  
+```
+User=zabbix
+Password=$zabbix_pwd 
+```  
+If pressing `Test connection` the replay is OK, press next.  
+Fill in `Name` field the name for the installation and press next, than press next again in the following page for starting the installation. Now you can press finish and you will go back to login page.  
+  
+**NOTE** For the first login the credentials are:  
+```
+Username=admin
+Password=zabbix
+```  
+  
+### Change username and password  
+  
+Log in using the above credentials and than clik on Administration -> Users -> Zabbix administrator -> users -> Admin -> Change Password.  
+Now you can set and save the new password. Log out and in with the new password.   
+   
 
 
 
