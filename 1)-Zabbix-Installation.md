@@ -66,7 +66,7 @@ Password=zabbix
   
 ### Change username and password  
   
-Log in using the above credentials and than clik on Administration -> Users -> Zabbix administrator -> users -> Admin -> Change Password.  
+Log in using the above credentials and than clik on `Administration -> Users -> Zabbix administrator -> users -> Admin -> Change Password`.  
 Now you can set and save the new password. Log out and in with the new password.   
    
 
