@@ -74,7 +74,11 @@ Now you can set and save the new password. Log out and in with the new password.
   
 As done in the previous chapter, install zabbix repository 
 `rpm -i http://repo.zabbix.com/zabbix/2.2/rhel/6/x86_64/zabbix-release-2.2-1.el6.noarch.rpm`  
-**NOTE** The host nodes can have different OS, make sure to download the appropriate `zabbix-release` rpm  
+  
+**NOTE:** The host nodes can have different OS, make sure to download the appropriate `zabbix-release` rpm  
+    
+Install `zabbix-agent`  
+`yum install zabbix-agent.x86_64`  
  
    
 
