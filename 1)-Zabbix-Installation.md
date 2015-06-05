@@ -68,7 +68,14 @@ Password=zabbix
   
 Log in using the above credentials and than clik on `Administration -> Users -> Zabbix administrator -> users -> Admin -> Change Password`.  
 Now you can set and save the new password. Log out and in with the new password.   
+  
+  
+## Zabbix-agent installation on host nodes  
+  
+As done in the previous chapter, install zabbix repository 
+`rpm -i http://repo.zabbix.com/zabbix/2.2/rhel/6/x86_64/zabbix-release-2.2-1.el6.noarch.rpm`  
+**NOTE** The host nodes can have different OS, make sure to download the appropriate `zabbix-release` rpm  
+ 
    
-
 
 
