@@ -41,7 +41,8 @@ mysql -u zabbix -p $zabbix_pwd < /usr/share/doc/zabbix-server-mysql-2.2.9/create
 mysql -u zabbix -p $zabbix_pwd < /usr/share/doc/zabbix-server-mysql-2.2.9/create/data.sql
 ```  
 It may take a while.  
-Now the web interface of zabbix should be     
+  
+
 
 
 
