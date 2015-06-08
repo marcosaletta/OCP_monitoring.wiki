@@ -99,11 +99,11 @@ ServerActive=$zabbix_server_IP
   
 **NOTA COSE APERTE**  
 1)Procedura per notificare il web service   
-2)Una volta che gli host sono stati trovati che template vanno agganciati 
-3)Come ci agganciamo a ceilometer
-4)Queste istruzioni sono per la IaaS, e zabbix metrics (o viceversa)
-5)Ma come diamo accesso agli utenti (utenti creati uno per uno? tramite pillar?)
-6)Fare test con Perugia 
-   
+2)Una volta che gli host sono stati trovati che template vanno agganciati   
+3)Come ci agganciamo a ceilometer  
+4)Queste istruzioni sono per la IaaS, e zabbix metrics (o viceversa)  
+5)Ma come diamo accesso agli utenti (utenti creati uno per uno? tramite pillar?)  
+6)Fare test con Perugia   
+     
 
 
