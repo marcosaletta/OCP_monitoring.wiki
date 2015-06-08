@@ -52,7 +52,7 @@ DBUser=zabbix
 DBPassword=$zabbix_pwd   
 ```  
   
-**IMPORTANT**  Installing `zabbix-server` on CentOS you can find some problem in get the server running fine.  
+**IMPORTANT:**  Installing `zabbix-server` on CentOS you can find some problem in get the server running fine.  
 The reason is the package `gnutls`, that have a version different (newer) form the `3.1.18` required by zabbix.
 In this case you can use use directly  
 `rpm -Uvh --force  ftp://bo.mirror.garr.it/pub/1/slc/centos/7.0.1406/updates/x86_64/Packages/gnutls-3.1.18-10.el7_0.x86_64.rpm`    
