@@ -4,7 +4,7 @@
   
 We are going to install zabbix server, zabbix  web front-end and mysql db.    
 Download the repository for zabbix  
-``rpm -i http://repo.zabbix.com/zabbix/2.2/rhel/7/x86_64/zabbix-release-2.2-1.el7.noarch.rpm``  
+``rpm -i http://repo.zabbix.com/zabbix/2.4/rhel/7/x86_64/zabbix-release-2.4-1.el7.noarch.rpm``  
 and update the system   
 ``yum update``    
   
