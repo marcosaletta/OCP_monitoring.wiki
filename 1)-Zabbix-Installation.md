@@ -52,11 +52,12 @@ DBUser=zabbix
 DBPassword=$zabbix_pwd   
 ```  
   
-**NOTE** Installing `zabbix-server` on CentOS you can find some problem in get the server running fine.  
+**IMPORTANT ** Installing `zabbix-server` on CentOS you can find some problem in get the server running fine.  
 The reason is the package `gnutls`, that have a version different (newer) form the `3.1.18` required by zabbix.
 In this case you can use use directly  
 `rpm -Uvh --force  ftp://bo.mirror.garr.it/pub/1/slc/centos/7.0.1406/updates/x86_64/Packages/gnutls-3.1.18-10.el7_0.x86_64.rpm`    
-or 
+or you can download it from `https://github.com/marcosaletta/OCP_monitoring`
+Than restart the service using `service zabbix-server` restart.  
   
 ### Front-end access  
   
@@ -110,5 +111,4 @@ ServerActive=$zabbix_server_IP
 5)Ma come diamo accesso agli utenti (utenti creati uno per uno? tramite pillar?)  
 6)Fare test con Perugia   
      
-
 
