@@ -9,7 +9,7 @@ and update the system
 ``yum update``    
   
 Now install `zabbix-server` and `zabbix-web-frontend`:  
-``yum install -y zabbix-server-mysql.x86_64 zabbix-web-mysql.noarch``  
+``yum install -y zabbix-server.x86_64 zabbix-web-mysql.noarch``  
 
 **NOTE**Manca esplicitamente l'installazione del database  
 To install `mysql` first install `epel` repository  
