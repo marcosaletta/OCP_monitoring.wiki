@@ -42,7 +42,16 @@ mysql -u zabbix -p $zabbix_pwd zabbix < /usr/share/doc/zabbix-server-mysql-2.4.5
 mysql -u zabbix -p $zabbix_pwd zabbix < /usr/share/doc/zabbix-server-mysql-2.4.5/create/data.sql
 ```  
 It may take a while.  
-  
+   
+Set in `/etc/zabbix/zabbix_server.conf` database user and password:  
+```  
+DBName=zabbix
+...
+DBUser=zabbix  
+...  
+DBPassword=$zabbix_pwd   
+```
+ 
   
 ### Front-end access  
   
