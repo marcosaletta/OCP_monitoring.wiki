@@ -78,7 +78,11 @@ As done in the previous chapter, install zabbix repository
 **NOTE:** The host nodes can have different OS, make sure to download the appropriate `zabbix-release` rpm  
     
 Install `zabbix-agent`  
-`yum install zabbix-agent.x86_64`  
+`yum install zabbix-agent.x86_64`    
+  
+Edit `vi /etc/zabbix/zabbix_agentd.conf` in order to allow auto-registration between agents and server. In the file set  
+```  
+ServerActive=$zabbix_server_IP  
  
    
 
