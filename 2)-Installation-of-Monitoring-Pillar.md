@@ -23,5 +23,17 @@ cd /opt/jboss-as-7.1.1.Final/bin
 ./standalone.sh
 ```    
 and stop it.  
+   
   
+## Environmental Variable   
+  
+Copy the path from your preferred installation and then edit the file `/etc/environment`:  
+``vi /etc/environment``  
+In this file, add the following line:
+``JBOSS_HOME="/opt/jboss-as-7.1.1.Final "``  
+That should be enough to set the environment variable. Now reload this file:  
+``source /etc/environment``  
+Test it by executing:  
+``echo $JBOSS_HOME``  
+
 
