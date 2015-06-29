@@ -12,8 +12,8 @@ Now install `zabbix-server` and `zabbix-web-frontend`:
 ``yum install -y zabbix-server.x86_64 zabbix-web-mysql.noarch``  
 
 **NOTE**Manca esplicitamente l'installazione del database  
-To install `mysql` first install `epel` repository  
-``yum install -y epel-release.noarch``  
+To install `mysql` first create the repository  
+``rpm -Uvh http://dev.mysql.com/get/mysql-community-release-el7-5.noarch.rpm``  
 and than   
 ``yum install -y mysql-community-server.x86_64``    
   
@@ -111,4 +111,3 @@ ServerActive=$zabbix_server_IP
 5)Ma come diamo accesso agli utenti (utenti creati uno per uno? tramite pillar?)  
 6)Fare test con Perugia   
      
-
