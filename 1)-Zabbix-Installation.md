@@ -39,11 +39,12 @@ mysql> flush privileges;
 where `$zabbix_pwd` is the password you have chosen for the table.
 Back in the shell we load the Zabbix SQL in the database we just created:  
 ```
-mysql -u zabbix -p $zabbix_pwd zabbix < /usr/share/doc/zabbix-server-mysql-2.4.5/create/schema.sql
-mysql -u zabbix -p $zabbix_pwd zabbix < /usr/share/doc/zabbix-server-mysql-2.4.5/create/images.sql
-mysql -u zabbix -p $zabbix_pwd zabbix < /usr/share/doc/zabbix-server-mysql-2.4.5/create/data.sql
+mysql -u zabbix -p$zabbix_pwd zabbix < /usr/share/doc/zabbix-server-mysql-2.4.5/create/schema.sql
+mysql -u zabbix -p$zabbix_pwd zabbix < /usr/share/doc/zabbix-server-mysql-2.4.5/create/images.sql
+mysql -u zabbix -p$zabbix_pwd zabbix < /usr/share/doc/zabbix-server-mysql-2.4.5/create/data.sql
 ```  
 It may take a while.  
+**NOTE** there must be no space between `-p` and the password.   
    
 Set in `/etc/zabbix/zabbix_server.conf` database user and password:  
 ```  
