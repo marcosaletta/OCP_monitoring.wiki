@@ -13,8 +13,9 @@ JAVA_HOME=/usr/lib/jvm/java-1.7.0-openjdk-1.7.0.79-2.5.5.2.el7_1.x86_64/
   
 Source the file   
 ``. /etc/environment``  
-and the check the path   
+and the check with   
 ``echo $JAVA_HOME``  
+if the path is correctly set.    
   
 ## JBOSS  
   
@@ -46,5 +47,4 @@ That should be enough to set the environment variable. Now reload this file:
 ``source /etc/environment``  
 Test it by executing:  
 ``echo $JBOSS_HOME``  
-
 
