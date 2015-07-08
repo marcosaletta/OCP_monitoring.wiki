@@ -3,7 +3,18 @@
 ##Pre-Installation Operations  
 Before move on you need to install `Java OpenJDK`:  
 ``yum install java-1.7.0-openjdk``  
+
+Check the installation and the version with the command `java -version`.
+    
+Search the path of the installation (usually something like `/usr/lib/jvm/java-1.7.0-openjdk-1.7.0.79-2.5.5.2.el7_1.x86_64`) and add it in `/etc/environment`:
+```
+JAVA_HOME=/usr/lib/jvm/java-1.7.0-openjdk-1.7.0.79-2.5.5.2.el7_1.x86_64/
+```   
   
+Source the file   
+``. /etc/environment``  
+and the check the path   
+``echo $JAVA_HOME``  
   
 ## JBOSS  
   
